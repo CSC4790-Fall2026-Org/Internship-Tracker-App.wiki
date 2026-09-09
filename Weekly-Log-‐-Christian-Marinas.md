@@ -7,7 +7,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|2| 8/31/26  | -  | IC  | 30  |
-|2| 9/2/26  | -  | IC | 60 |
-|2| 9/4/26  | - | IC| 40 |
-|2| 9/9/26 | - | IC  | 35 |
+|2| 9/2/26 | Started Figma wireframe | IC  | 60  |
+|2| 9/2/26  | Researched feature ideas  | OC | 45 |
+|2| 9/4/26  | Continued working on Wireframe, created user stories to add to backlog| IC| 40 |
+
