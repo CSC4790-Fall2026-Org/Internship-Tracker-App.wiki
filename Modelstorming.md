@@ -1,0 +1,1 @@
+ sketches (rough diagrams of system structure) or similar design diagram, include photos
