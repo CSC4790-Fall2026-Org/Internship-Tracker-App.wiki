@@ -4,4 +4,4 @@
 
 **Decision Fragmentation.** Decisions scattered across Figma, GitHub, and chat tools risk getting lost. The GitHub wiki is our single source of truth, linking out to other tools rather than duplicating content.
 
-**Schedule Conflicts,**Team availability will likely dip during midterms and other coursework deadlines. We're identifying those weeks early, front-loading riskier work before them, and building buffer into sprint planning.
+**Schedule Conflicts.** Team availability will likely dip during midterms and other coursework deadlines. We're identifying those weeks early, front-loading riskier work before them, and building buffer into sprint planning.
