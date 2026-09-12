@@ -1,1 +1,1 @@
- sketches (rough diagrams of system structure) or similar design diagram, include photos
+<img width="600" alt="pipeline_modelstorming_sketch" src="https://github.com/user-attachments/assets/aa61e602-0fa8-40d9-a170-ac5fbfc3d9a3" />
