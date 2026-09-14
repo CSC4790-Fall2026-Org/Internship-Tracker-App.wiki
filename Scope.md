@@ -1,1 +1,3 @@
-Whats in and out of scope
+For Release 1, Pipeline's scope is intentionally narrow: Application Tracking and the Dashboard. Users will be able to create, edit, and view job/internship applications with core fields (company, position, status, deadline, notes), and the Dashboard will surface a basic overview of that data such as upcoming deadlines and recent activity. This gives us a working core before layering on anything else.
+
+Out of scope for Release 1: Calendar, Networking, Analytics/visualizations, and the AI Career Coach. These are meaningful parts of the overall product vision, but each depends on the Application data model being stable first, and the AI Coach specifically carries open feasibility questions (see Feasibility page) that shouldn't block early progress. We're deferring them to Releases 2–4 rather than building shallow, unfinished versions of everything at once.
