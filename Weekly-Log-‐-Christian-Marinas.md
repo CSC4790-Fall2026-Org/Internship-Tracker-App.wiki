@@ -11,3 +11,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/2/26  | Researched feature ideas  | OC | 45 |
 |2| 9/4/26  | Continued working on Wireframe, created user stories to add to backlog| IC| 40 |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|2| 9/7/26 | Worked on wiki artifacts | OC| 60  |
+|2| 9/9/26  | Started drafting presentation | IC | 50 |
+|2| 9/11/26  | Researched competitors, risks, scope, etc. | IC| 50 |
+|2| 9/13/26  | Finalized presentation| OC | 45 |
