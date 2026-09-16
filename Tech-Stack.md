@@ -1,5 +1,5 @@
 Frontend: React
 
-Backend: Firebase
+Backend: Supabase
 
 AI LLM: Open AI
