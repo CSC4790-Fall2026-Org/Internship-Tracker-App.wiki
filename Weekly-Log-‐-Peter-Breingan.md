@@ -7,3 +7,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/2/26  | Started working on our design on Figma  | IC  | 45  |
 |2| 9/3/26  | researched feature ideas  | OC | 60 |
 |2| 9/4/26  | Continued to work on design on Figma with teammates | IC| 40 |
+|3| 9/7/26 | Researched different databases  | OC  | 60 |
+|3| 9/9/26  | Worked on our release 1 presentation  | IC  | 45  |
+|3| 9/11/26  | Researched competitors and different feature types  | OC | 60 |
+|3| 9/13/26  | Finalized PowerPoint presentation in class | IC| 40 |
