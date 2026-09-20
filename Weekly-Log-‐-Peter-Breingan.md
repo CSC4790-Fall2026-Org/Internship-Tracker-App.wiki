@@ -11,3 +11,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/9/26  | Worked on our release 1 presentation  | IC  | 45  |
 |3| 9/11/26  | Researched competitors and different feature types  | OC | 60 |
 |3| 9/13/26  | Finalized PowerPoint presentation in class | IC| 40 |
+|4| 9/14/26 | Presented our idea to class and listened to other group's presentations  | IC  | 50 |
+|4| 9/16/26  | Discussed and worked on our design plan for our web app  | IC  | 45  |
+|4| 9/17/26  | Researched different databases that could be used  | OC | 60 |
+|4| 9/18/26  | Created and set up Supabase database for our project| IC| 50 |
