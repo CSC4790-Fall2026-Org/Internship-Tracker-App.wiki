@@ -17,3 +17,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/9/26  | Started drafting presentation | IC | 50 |
 |3| 9/11/26  | Researched competitors, risks, scope, etc. | IC| 50 |
 |3| 9/13/26  | Finalized presentation| OC | 45 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/14/26 | Class Presentation and listened to others | IC | 50  |
+|4| 9/16/26  | Discussed and worked on design plan and potential additions | IC | 50 |
+|4| 9/17/26  | Researched Supabase vs Firebase | OC| 50|
+|4| 9/18/26  | Discussed with team how to integrate Supabase into Figma starter code| IC | 50 |
