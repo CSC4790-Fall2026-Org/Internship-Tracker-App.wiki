@@ -15,3 +15,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/16/26  | Discussed and worked on our design plan for our web app  | IC  | 45  |
 |4| 9/17/26  | Researched different databases that could be used  | OC | 60 |
 |4| 9/18/26  | Created and set up Supabase database for our project| IC| 50 |
+|5| 9/21/26  | Implemented our project into the Supabase database to make it funtional| IC| 50 |
+|5| 9/23/26  | Created both the Networking and Calendar pages in our app| IC| 50 |
+
+
