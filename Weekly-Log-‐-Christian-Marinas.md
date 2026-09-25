@@ -24,3 +24,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/16/26  | Discussed and worked on design plan and potential additions | IC | 50 |
 |4| 9/17/26  | Researched Supabase vs Firebase | OC| 50|
 |4| 9/18/26  | Discussed with team how to integrate Supabase into Figma starter code| IC | 50 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/21/26 | Completed the 360° stakeholder view with full characterization on the wiki | IC | 50  |
+|5| 9/22/26  | Finished the AI usage log, meeting log, and a new section tracking instructor feedback received and actions taken to address it | OC | 60 |
+|5| 9/23/26  | Began implementation work on the user profile tab. | IC| 50|
+|5| 9/25/26  | Researched marketecture diagrams as a format for the Release 2 design diagram| IC | 50 |
