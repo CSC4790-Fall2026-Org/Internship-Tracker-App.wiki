@@ -17,5 +17,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/18/26  | Created and set up Supabase database for our project| IC| 50 |
 |5| 9/21/26  | Implemented our project into the Supabase database to make it funtional| IC| 50 |
 |5| 9/23/26  | Created both the Networking and Calendar pages in our app| IC| 50 |
+|5| 9/24/26  | Researched how to implement AI into a Job recommendation page| OC| 60 |
+|5| 9/25/26  | Created the Jobs page in the app that reads in the users resume and gives AI generated job application recommendations based off the users skills and interests| IC| 50 |
 
 
