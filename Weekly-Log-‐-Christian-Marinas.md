@@ -31,3 +31,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/26  | Finished the AI usage log, meeting log, and a new section tracking instructor feedback received and actions taken to address it | OC | 60 |
 |5| 9/23/26  | Began implementation work on the user profile tab. | IC| 50|
 |5| 9/25/26  | Researched marketecture diagrams as a format for the Release 2 design diagram| IC | 50 |
+|5| 9/28/26  | Began working on marketecture diagram | IC | 50 |
+
