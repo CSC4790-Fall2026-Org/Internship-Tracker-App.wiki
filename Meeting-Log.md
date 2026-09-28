@@ -1,6 +1,7 @@
  
 | Date | Attendees | Length | Location | Notes |
 |------|-----------|--------|----------|-------|
+| Monday 9/28/26 | Christian, Peter, Wade | 50 min | In class | Demo'd to buddy team, split up work and assigned cards accordingly on project board |
 | Fri 9/25/26 | Christian, Peter, Wade | 50 min | In class | Researched marketecture diagrams as the format for the Release 2 design diagram. Continued implementation work. |
 | Wed 9/23/26 | Christian, Peter, Wade | 50 min | In class | Began implementing the user profile tab. Built the Networking and Calendar pages. |
 | Mon 9/21/26 | Christian, Peter, Wade | 50 min | In class | Sprint 5 kickoff. Connected the app to the Supabase database. Completed the 360° stakeholder view on the wiki. Reviewed Release 1 instructor feedback. |
