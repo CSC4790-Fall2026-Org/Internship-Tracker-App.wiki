@@ -1,6 +1,8 @@
  
 | Date | Attendees | Length | Location | Notes |
 |------|-----------|--------|----------|-------|
+| Fri 10/2/26 | Christian, Peter, Wade | 50 min | In class | Worked demo presentation and screen recording video for demo |
+| Wed 9/30/26 |Peter | 50 min | In class | Worked on Job application rec |
 | Mon 9/28/26 | Christian, Peter, Wade | 50 min | In class | Demo'd to buddy team, split up work and assigned cards accordingly on project board |
 | Fri 9/25/26 | Christian, Peter, Wade | 50 min | In class | Researched marketecture diagrams as the format for the Release 2 design diagram. Continued implementation work. |
 | Wed 9/23/26 | Christian, Peter, Wade | 50 min | In class | Began implementing the user profile tab. Built the Networking and Calendar pages. |
