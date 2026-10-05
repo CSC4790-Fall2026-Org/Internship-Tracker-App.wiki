@@ -1,2 +1,6 @@
 Release 1: 
 We used Figma's AI tools to help design wireframes for our main Release 1 screens: the dashboard, the applications list, the application detail page, and the add application form. We went screen by screen, writing a prompt for each one that described what we wanted it to show and do. This helped us actually see what our app could look like and made our goals feel a lot more concrete. It also helped us check whether our user stories made sense as real pages. Once we were happy with the designs, we used Figma to generate some starter code from the wireframes. It's not perfect, so we're using it as a starting point and editing it ourselves to fit our React and Supabase setup.
+
+Release 2: 
+
+During Release 2, our team used Claude as a development assistant. We mainly used it to help structure and format our GitHub wiki pages, including the Testing Evidence page, so our documentation was clear and consistent. We also used Claude to generate realistic mock data, such as sample applications and contacts, and insert it into our Supabase database. This let us test and demo features like the dashboard and application tracking with meaningful data instead of empty screens. A team member reviewed all AI-generated content before it was committed or published. We kept API keys and other credentials out of every AI prompt.
