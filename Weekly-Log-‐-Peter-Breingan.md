@@ -19,5 +19,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/23/26  | Created both the Networking and Calendar pages in our app| IC| 50 |
 |5| 9/24/26  | Researched how to implement AI into a Job recommendation page| OC| 60 |
 |5| 9/25/26  | Created the Jobs page in the app that reads in the users resume and gives AI generated job application recommendations based off the users skills and interests| IC| 50 |
+|6| 9/28/26  | Brainstormed future improvements and features for the app and discussed how feasible a mobile app could work with our app| IC| 50 |
+|6| 9/29/26  | Researched and read into how it would be possible to integrate Google and Apple calendar with our app's calendar| OC| 60 |
+|6| 9/30/26  | Added in mock applications and information to my app account in order to prepare for the live demo for Release #2| IC| 50 |
+|6| 10/2/26  | Worked on our Release #2 PowerPoint presentation| IC| 50 |
+
+
+
+
 
 
