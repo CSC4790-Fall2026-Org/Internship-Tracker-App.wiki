@@ -1,6 +1,8 @@
  
 | Date | Attendees | Length | Location | Notes |
 |------|-----------|--------|----------|-------|
+| Wed 10/7/26 | Christian, Peter, Wade | 50 min | In class | Release 2 Retrospective + Release 3 Planning |
+| Mon 10/5/26 | Christian, Peter, Wade | 50 min | In class | Demo Presentation |
 | Fri 10/2/26 | Christian, Peter, Wade | 50 min | In class | Worked demo presentation and screen recording video for demo |
 | Wed 9/30/26 |Peter | 50 min | In class | Worked on Job application rec |
 | Mon 9/28/26 | Christian, Peter, Wade | 50 min | In class | Demo'd to buddy team, split up work and assigned cards accordingly on project board |
