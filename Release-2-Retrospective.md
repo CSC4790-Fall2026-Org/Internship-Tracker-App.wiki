@@ -1,1 +1,3 @@
-Release 2
+What went well in Release 2? We did a good job implementing many of the features that we planned for Release 2. We were on track with our backlog and made sure to update it accordingly. We worked together at a good pace.
+
+What could be improved for Release 3? We could do a better job documenting what were working on. We also need to start working to create a functional AI chat bot because this is a key feature for our project.
