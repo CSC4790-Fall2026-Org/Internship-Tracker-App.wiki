@@ -23,6 +23,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/26  | Researched and read into how it would be possible to integrate Google and Apple calendar with our app's calendar| OC| 60 |
 |6| 9/30/26  | Added in mock applications and information to my app account in order to prepare for the live demo for Release #2| IC| 50 |
 |6| 10/2/26  | Worked on our Release #2 PowerPoint presentation| IC| 50 |
+|8| 10/21/26  | Added Google Authentication into the Sign Up and Login Process| IC| 50 |
+
 
 
 
