@@ -23,5 +23,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/30/26 | Finalized marketecture | OC (excused absence) | 50  |
 |6| 10/2/26 | Recorded video for demo | IC | 50  |
 |6| 10/4/26 | Created release 2 progress, testing evidence, wiki pages, practiced demo | OC | 100  |
-
-
+|6| 10/7/26 | Release 2 retro | IC| 50  |
+|8| 10/9/26 | Researched how to improve UI, played around with different designs | OC | 100  |
+|8| 10/19/26 | Release 3 planning | IC | 50  |
+|8| 10/20/26 | Added brag doc, career log | OC | 100  |
+|8| 10/21/26 | Researched google authentication connection to supabase | IC | 50  |
+|8| 10/22/26 | Added more onboarding questions to sign up | OC | 120  |
+|8| 10/23/26 | Implemented google authentication | IC | 50 |
+|8| 10/26/26 | Demo'd to buddy team | IC | 50 |
