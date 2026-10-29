@@ -27,6 +27,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/20/26  | Researched different ways to improve UI within the app | OC| 60 |
 |8| 10/21/26  | Worked on implementing new UI changes and improvements within the app | IC| 50 |
 |8| 10/23/26  | Researched on how to implement Google Calendar into the calendar within our app | IC| 50 |
+|9| 10/26/26  | Successfully implemented Google Calendar connection with our app's calendar | IC| 50 |
+|9| 10/27/26  | Researched and made a plan to build a mobile app that connects with our web app | OC| 60 |
+|9| 10/28/26  | Began development of the mobile app | IC| 50 |
+|9| 10/30/26  | Continued development of the mobile app, focusing on making sure it connects with our Supabase database | IC| 50 |
+
+
+
 
 
 
