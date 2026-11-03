@@ -30,4 +30,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/26 | Researched google authentication connection to supabase | IC | 50  |
 |8| 10/22/26 | Added more onboarding questions to sign up | OC | 120  |
 |8| 10/23/26 | Implemented google authentication | IC | 50 |
-|8| 10/26/26 | Demo'd to buddy team | IC | 50 |
+|9| 10/26/26 | Demo'd to buddy team | IC | 50 |
+|9| 10/27/26 | Researched mobile app implementations | OC | 60 |
+|9| 10/28/26 | Gemini implementation as backup to Groq | IC | 50 |
+|9| 10/30/26 | Demo'd to buddy team | IC | 50 |
+|9| 11/2/26 | Worked on figuring out project poster | IC | 50 |
+
