@@ -31,6 +31,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/27/26  | Researched and made a plan to build a mobile app that connects with our web app | OC| 60 |
 |9| 10/28/26  | Began development of the mobile app | IC| 50 |
 |9| 10/30/26  | Continued development of the mobile app, focusing on making sure it connects with our Supabase database | IC| 50 |
+|10| 11/2/26  | Created a draft of our poster for presentation | IC| 50 |
+|10| 11/3/26  | Worked on designs for a App icon | OC| 60 |
+|10| 11/4/26  | Finalized App icon and began process of implementing it into the app | IC| 50 |
+
+
 
 
 
