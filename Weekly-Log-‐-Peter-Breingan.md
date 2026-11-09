@@ -34,6 +34,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/2/26  | Created a draft of our poster for presentation | IC| 50 |
 |10| 11/3/26  | Worked on designs for a App icon | OC| 60 |
 |10| 11/4/26  | Finalized App icon and began process of implementing it into the app | IC| 50 |
+|10| 11/6/26  | Began designing our poster on Canva | IC| 50 |
+
 
 
 
