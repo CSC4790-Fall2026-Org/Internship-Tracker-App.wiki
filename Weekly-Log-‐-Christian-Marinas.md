@@ -34,5 +34,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/27/26 | Researched mobile app implementations | OC | 60 |
 |9| 10/28/26 | Gemini implementation as backup to Groq | IC | 50 |
 |9| 10/30/26 | Demo'd to buddy team | IC | 50 |
-|9| 11/2/26 | Worked on figuring out project poster | IC | 50 |
+|10| 11/2/26 | Worked on figuring out project poster | IC | 50 |
+|10| 11/3/26 | Looked at different app icons | OC | 60 |
+|10| 11/4/26 | Fit rest of app to match new app icon | IC | 50 |
+|10| 11/6/26 | Rough draft of poster on canva | IC | 50 |
+|10| 11/8/26 | Worked on Canva| OC | 60 |
+
+
+
 
