@@ -39,6 +39,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/4/26 | Fit rest of app to match new app icon | IC | 50 |
 |10| 11/6/26 | Rough draft of poster on canva | IC | 50 |
 |10| 11/8/26 | Worked on Canva| OC | 60 |
+|11| 11/11/26 | Reformatted project poster | IC | 50 |
+|11| 11/12/26 | Changed theme of poster to match app UI | OC | 60 |
+|11| 11/13/26 | Finalized powerpoint presentation | IC | 50 |
+|11| 11/16/26 | Demo 3 | IC | 50 |
 
 
 
