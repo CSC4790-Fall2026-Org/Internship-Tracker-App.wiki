@@ -31,16 +31,16 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/22/26 | Added more onboarding questions to sign up | OC | 120  |
 |8| 10/23/26 | Implemented google authentication | IC | 50 |
 |9| 10/26/26 | Demo'd to buddy team | IC | 50 |
-|9| 10/27/26 | Researched mobile app implementations | OC | 60 |
+|9| 10/27/26 | Researched mobile app implementations | OC | 100 |
 |9| 10/28/26 | Gemini implementation as backup to Groq | IC | 50 |
 |9| 10/30/26 | Demo'd to buddy team | IC | 50 |
 |10| 11/2/26 | Worked on figuring out project poster | IC | 50 |
 |10| 11/3/26 | Looked at different app icons | OC | 60 |
 |10| 11/4/26 | Fit rest of app to match new app icon | IC | 50 |
 |10| 11/6/26 | Rough draft of poster on canva | IC | 50 |
-|10| 11/8/26 | Worked on Canva| OC | 60 |
+|10| 11/8/26 | Worked on Canva| OC | 110 |
 |11| 11/11/26 | Reformatted project poster | IC | 50 |
-|11| 11/12/26 | Changed theme of poster to match app UI | OC | 60 |
+|11| 11/12/26 | Changed theme of poster to match app UI | OC | 100 |
 |11| 11/13/26 | Finalized powerpoint presentation | IC | 50 |
 |11| 11/16/26 | Demo 3 | IC | 50 |
 
