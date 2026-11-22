@@ -43,6 +43,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/12/26 | Changed theme of poster to match app UI | OC | 100 |
 |11| 11/13/26 | Finalized powerpoint presentation | IC | 50 |
 |11| 11/16/26 | Demo 3 | IC | 50 |
+|12| 11/22/26 | Reflection + Lightning Talk | OC | 45 |
+
 
 
 
