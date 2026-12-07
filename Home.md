@@ -38,7 +38,8 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 ---
  
 ## 3. Scope Adjustments ✍️
-*One paragraph max. How scope evolved, any pivots (e.g., TrackPath → Pipeline rename), tied to specific requirements.*
+Our scope started as a straightforward internship tracker for organizing applications. The first plan used Firebase, but within the first few weeks we moved to Supabase so we could use Postgres with row-level security and Edge Functions that keep AI keys on the server. We also gave the app a broader brand name, Pipeline, while keeping the repo name Internship-Tracker-App. The core requirements came first: application tracking with a drag-and-drop Kanban board, calendar, networking contacts, search, and CSV import/export. Two AI features followed: resume parsing and Adzuna job recommendations. From user feedback, the biggest pivot was widening the scope beyond internships. Onboarding now asks for career stage and field, so seniors get new-grad and full-time matches instead of internships, and jobs are matched from those answers until a resume is uploaded. We also added features we hadn't planned at the start: a career log and brag doc, an AI career coach, Google Calendar sync, and pre-filling an application from a pasted job posting. The LLM setup changed too. After hitting Groq's free-tier rate limits, we briefly switched to Gemini and then settled on Groq first with Gemini as the fallback. Finally, a companion Expo mobile app went from a stretch goal to a full deliverable that shares the same Supabase backend.
+
  
 ---
  
@@ -50,7 +51,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 ## 5. Design
  
 ### 5.1 Design Narrative 
-The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (React Native, Expo) that both run on a single Supabase project. Supabase Auth handles sign-in with email/password or Google OAuth and issues JWTs. Postgres stores all user data, and Row-Level Security keeps each user's rows private. Uploaded resumes go in a private Storage bucket. Anything involving third-party APIs runs in Deno Edge Functions: job search through Adzuna, an AI career coach, job-posting extraction, and resume parsing. All of the AI features share one LLM wrapper that calls Groq and falls back to Gemini when Groq errors. A separate token-authenticated endpoint serves an .ics calendar feed that external calendar apps subscribe to. API keys are stored only as server-side secrets and never ship to clients. In the data model, each user owns their applications, and each application has its own interview stages, tasks, calendar events, career log entries, and linked contacts.
+Pipeline is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (React Native, Expo) that both run on a single Supabase project. Supabase Auth handles sign-in with email/password or Google OAuth and issues JWTs. Postgres stores all user data, and Row-Level Security keeps each user's rows private. Uploaded resumes go in a private Storage bucket. Anything involving third-party APIs runs in Deno Edge Functions: job search through Adzuna, an AI career coach, job-posting extraction, and resume parsing. All of the AI features share one LLM wrapper that calls Groq and falls back to Gemini when Groq errors. A separate token-authenticated endpoint serves an .ics calendar feed that external calendar apps subscribe to. API keys are stored only as server-side secrets and never ship to clients. In the data model, each user owns their applications, and each application has its own interview stages, tasks, calendar events, career log entries, and linked contacts.
  
 ### 5.2 Design Diagram
 [Final design diagram](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Modelstorming)
@@ -80,7 +81,7 @@ The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a
 ## 7. Testing
  
 ### 7.1 Test Scenarios
-[Test scenarios with pass/fail history](LINK). *Add a final dated run column before submitting.*
+[Test scenarios with pass/fail history](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Test-Scenarios). 
  
 ### 7.2 Alpha Test Results
 [Alpha test report](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)
