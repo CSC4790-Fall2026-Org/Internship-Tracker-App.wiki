@@ -62,11 +62,6 @@ The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a
 ### 6.1 Development Environment
 - [Tech stack](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Tech-Stack)
 - Development tools: VS Code, Claude Code
-- Repositories:
- 
-| Repo | Purpose |
-| --- | --- |
-| [repo-name](LINK) | One-sentence description |
  
 ### 6.2 Implementation Challenges ✍️
 *Brief explanation of obstacles and how they were resolved. Link to existing wiki entries or issues where they exist.*
