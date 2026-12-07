@@ -115,8 +115,8 @@ Answer on the AI Usage page:
  
 ---
  
-## 9. Future Plans ✍️
-*Continue as hobby/independent study? Release to market? OK for team members or future students to continue?*
+## 9. Future Plans
+We have several plans for the future development of our project. First, we plan to identify and fix any remaining bugs while improving the overall UI and user experience of our mobile app. Once these updates are complete, we plan to publish the app on the App Store so that users can begin accessing and using our project.
  
 ---
  
