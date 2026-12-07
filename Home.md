@@ -120,8 +120,7 @@ We have several plans for the future development of our project. First, we plan 
  
 ---
  
-## 10. Project Retrospective ✍️
-*From the Dec. 7 in-class retrospective. One paragraph per area.*
+## 10. Project Retrospective 
  
 ### 10.1 Reflection
 
