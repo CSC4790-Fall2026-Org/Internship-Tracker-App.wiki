@@ -1,10 +1,6 @@
 # Pipeline – Final Report
-**CSC 4790 – Senior Projects, Fall 2026 · Team 4**
+**CSC 4790 – Senior Projects, Fall 2026**
 **Team:** Christian Marinas, Peter Breingan, Wade Weston
- 
-> Replace every `(LINK)` with the real URL. Wiki link syntax: `[Page name](https://github.com/ORG/REPO/wiki/Page-Name)`
-> Sections marked ✍️ need new, team-written content (AI not permitted for written work).
- 
 ---
  
 ## 1. Final Artifact Links
