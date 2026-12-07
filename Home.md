@@ -126,5 +126,5 @@ One piece of advice we would give future groups is to choose a project that ever
 ---
  
 ## Prior Instructor Feedback
-All feedback from Releases 1, 2 and 3 and how it was addressed: [Feedback tracking page](LINK)
+All feedback from Releases 1, 2 and 3 and how it was addressed: [Feedback tracking page](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Feedback)
  
