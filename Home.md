@@ -90,6 +90,11 @@ Pipeline is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (R
  
 ### 7.3 Known Issues
 
+- [#84 – Scanned (image-only) resume PDFs can't be parsed](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/84)
+- [#85 – Importing a job posting from a URL fails on most large job boards](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/85)
+- [#86 – AI features and job recommendations fail when Adzuna/Groq free-tier limits are hit](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/86)
+- [#87 – Gemini fallback is capped at ~20 requests/day](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/87)
+- [#88 – Career coach chat history is lost when leaving the page](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/88)
 
  
 ---
@@ -100,8 +105,6 @@ Pipeline is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (R
 ---
  
 ## 9. Future Plans
-## Future Plans
-
 We plan to keep developing Pipeline as a hobby project after the semester ends. We built it to solve a problem we face ourselves, managing internship and job applications, and we want to keep improving it as we go through our own job searches. Our first priority is to fix the remaining bugs, starting with the known issues listed above, and to improve the UI and overall experience of the mobile app. Once the app is stable, we plan to publish it on the App Store so students can start using it, and to deploy the web app publicly on Vercel ([#55](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/55)) so users can switch between their phone and computer with the same account and data. After launch, we want to build on the feedback from our alpha testers at the Villanova Career Center. That means expanding the AI Career Coach to give personalized resume feedback using the user's resume and Brag Doc, adding networking features that suggest opportunities and help users draft outreach messages, and continuing to improve the relevance of job recommendations. In the long run, we want Pipeline to be useful beyond the student job search, as a place to keep track of applications, accomplishments and career growth over time. Because this is a hobby project, we will add features gradually as our schedules allow, and we will let real user feedback after the App Store release decide what we build next.
  
 ---
