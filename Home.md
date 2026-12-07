@@ -65,8 +65,14 @@ Pipeline is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (R
 - Development tools: VS Code, Claude Code
  
 ### 6.2 Implementation Challenges ✍️
-*Brief explanation of obstacles and how they were resolved. Link to existing wiki entries or issues where they exist.*
- 
+## Obstacles
+
+- **API rate limits:** Adzuna's and Groq's free tiers hit their limits when job searches ran too often ([#53](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/53)). We now save recommendations, limit how often they refresh, and fall back to Google Gemini when Groq is rate-limited ([#61](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/61), [PR #63](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/63)).
+- **Poorly fitting recommendations:** every user was shown internships, including seniors ([Release 1 Retrospective](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Release-1-Retrospective)). Onboarding now asks for career stage and field, and job matches use those answers ([#54](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/54), [PR #58](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/58), [PR #59](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/59)).
+- **Mobile bugs:** Kanban drag-and-drop didn't work on phones ([#56](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/56)), and Google sign-in on mobile redirected to the website ([#66](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/66)). We added touch drag support and fixed the sign-in redirect.
+- **Job boards block scraping:** most large job boards block servers from fetching their pages, so "Import from posting" works mainly from pasted text ([#62](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/62), [PR #64](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/64)).
+- **Outdated AI-generated code:** our AI coding agent used old Expo APIs, so we added a project rule file telling it to check current docs first ([AI Usage](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/AI-Usage)).
+- **Team skills and schedule:** we chose a well-documented stack, paired members on early stories, and did the riskier work before midterms ([Risk Identification and Mitigation](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Risk-identification-and-Mitigation)). 
 ### 6.3 Code Samples
 - [Sample 1 – description](LINK to file#L10-L40 or commit)
 - [Sample 2 – description](LINK)
