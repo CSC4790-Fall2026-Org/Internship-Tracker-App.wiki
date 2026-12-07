@@ -92,21 +92,7 @@ The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a
 ---
  
 ## 8. AI Usage
-[AI Usage page](LINK). *Update that page with the two sections below.*
- 
-### 8.1 Project Functionality ✍️
-Answer on the AI Usage page:
-- How AI provides functionality in the app
-- How it is accessed technically, with **file paths and line numbers** (e.g., the prompt location)
-- Response format (JSON, text, etc.)
-- Models used, free vs. paid, gateway (e.g., OpenRouter) or direct API
- 
-### 8.2 Software Engineering ✍️
-Answer on the AI Usage page:
-- Tasks AI was used for (coding, testing, design, debugging, sample data…)
-- Models, free vs. paid, IDE(s)
-- How it helped / how it hindered
-- Any deskilling? Any new skills gained?
+[AI Usage page](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/AI-Usage)
  
 ---
  
