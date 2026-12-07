@@ -53,7 +53,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 *One paragraph describing the final architecture shown below.*
  
 ### 5.2 Design Diagram
-[Final design diagram](LINK)
+[Final design diagram](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Modelstorming)
  
 ---
  
