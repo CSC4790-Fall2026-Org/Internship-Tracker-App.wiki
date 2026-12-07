@@ -124,11 +124,16 @@ We have several plans for the future development of our project. First, we plan 
 *From the Dec. 7 in-class retrospective. One paragraph per area.*
  
 ### 10.1 Reflection
- 
+
+We believe our app turned out well, and we were able to successfully implement many of the features we originally envisioned. We received positive feedback from alpha testers at the Career Center and were able to develop both a web and mobile application connected through a shared backend database. Some areas for further improvement include incorporating additional AI-powered features and implementing a more advanced AI model to generate higher-quality outputs. Our three original adjectives were meaningful, creative, and organized. We believe our app successfully reflects all three by providing value to users through organizing their job applications and simplifying the overall application process. One of the biggest lessons we learned throughout this project was the importance of staying on track and consistently dedicating time to development. Even small contributions can add up over time and make a significant difference in the overall progress and quality of a project. 
+
 ### 10.2 Curriculum
+
+Starting with our Database course, the material covered was extremely helpful throughout this project. Since our app uses Supabase, the course provided us with a strong foundation in understanding databases and how they integrate with our application. CSC 2053 also gave us valuable experience in frontend design and developing features that create a positive user experience. Finally, CSC 4700 provided us with a solid understanding of the software development process, particularly how to collaborate effectively as a team and work through development sprints using an Agile methodology. Overall, each of these courses contributed important skills and knowledge that helped us successfully develop our project.
  
 ### 10.3 Advice
- 
+
+One piece of advice we would give future groups is to choose a project that every team member is genuinely interested in. This makes brainstorming new ideas easier and helps keep everyone motivated throughout the development process. Another important piece of advice is to divide responsibilities evenly among team members. This ensures that everyone contributes fairly and prevents one person from becoming overwhelmed with too much work. Having a shared interest in the project and maintaining an equal distribution of responsibilities can make the overall experience much more productive and enjoyable. 
 ---
  
 ## Prior Instructor Feedback
