@@ -50,7 +50,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 ## 5. Design
  
 ### 5.1 Design Narrative ✍️
-*One paragraph describing the final architecture shown below.*
+The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (React Native, Expo) that both run on a single Supabase project. Supabase Auth handles sign-in with email/password or Google OAuth and issues JWTs. Postgres stores all user data, and Row-Level Security keeps each user's rows private. Uploaded resumes go in a private Storage bucket. Anything involving third-party APIs runs in Deno Edge Functions: job search through Adzuna, an AI career coach, job-posting extraction, and resume parsing. All of the AI features share one LLM wrapper that calls Groq and falls back to Gemini when Groq errors. A separate token-authenticated endpoint serves an .ics calendar feed that external calendar apps subscribe to. API keys are stored only as server-side secrets and never ship to clients. In the data model, each user owns their applications, and each application has its own interview stages, tasks, calendar events, career log entries, and linked contacts.
  
 ### 5.2 Design Diagram
 [Final design diagram](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Modelstorming)
