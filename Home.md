@@ -134,6 +134,7 @@ Starting with our Database course, the material covered was extremely helpful th
 ### 10.3 Advice
 
 One piece of advice we would give future groups is to choose a project that every team member is genuinely interested in. This makes brainstorming new ideas easier and helps keep everyone motivated throughout the development process. Another important piece of advice is to divide responsibilities evenly among team members. This ensures that everyone contributes fairly and prevents one person from becoming overwhelmed with too much work. Having a shared interest in the project and maintaining an equal distribution of responsibilities can make the overall experience much more productive and enjoyable. 
+
 ---
  
 ## Prior Instructor Feedback
