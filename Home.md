@@ -10,10 +10,10 @@
 ## 1. Final Artifact Links
 | Artifact | Link |
 | --- | --- |
-| 1.1 Final Abstract (title + team members) | [Final abstract](LINK to final-presentation-2026/abstract) |
-| 1.2 Final Poster | [Poster](LINK to final-presentation-2026/poster) |
-| 1.3 Lightning Talk | [Lightning talk slides](LINK to final-presentation-2026/lightning-talk) |
-| 1.4 Project Management | [GitHub Project board](LINK) |
+| 1.1 Final Abstract (title + team members) | [Final abstract](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/abstract/Pipeline_Abstract.txt) |
+| 1.2 Final Poster | [Poster](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/poster/Pipeline.jpg) |
+| 1.3 Lightning Talk | [Lightning talk slides](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/lightning-talk/Pipeline%20Lightning%20Talk.pptx) |
+| 1.4 Project Management | [GitHub Project board](https://github.com/orgs/CSC4790-Fall2026-Org/projects/11) |
 | 1.5 Final Demo Video | [OneDrive folder](LINK) |
 | Release 2 Demo Video *(requested in Release 2 feedback)* | [Release 2 demo](LINK) |
  
