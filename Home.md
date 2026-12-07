@@ -31,7 +31,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
  
 ---
  
-## 3. Scope Adjustments ✍️
+## 3. Scope Adjustments 
 Our scope started as a straightforward internship tracker for organizing applications. The first plan used Firebase, but within the first few weeks we moved to Supabase so we could use Postgres with row-level security and Edge Functions that keep AI keys on the server. We also gave the app a broader brand name, Pipeline, while keeping the repo name Internship-Tracker-App. The core requirements came first: application tracking with a drag-and-drop Kanban board, calendar, networking contacts, search, and CSV import/export. Two AI features followed: resume parsing and Adzuna job recommendations. From user feedback, the biggest pivot was widening the scope beyond internships. Onboarding now asks for career stage and field, so seniors get new-grad and full-time matches instead of internships, and jobs are matched from those answers until a resume is uploaded. We also added features we hadn't planned at the start: a career log and brag doc, an AI career coach, Google Calendar sync, and pre-filling an application from a pasted job posting. The LLM setup changed too. After hitting Groq's free-tier rate limits, we briefly switched to Gemini and then settled on Groq first with Gemini as the fallback. Finally, a companion Expo mobile app went from a stretch goal to a full deliverable that shares the same Supabase backend.
 
  
