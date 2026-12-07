@@ -43,7 +43,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 ---
  
 ## 4. Risks
-[Risks and mitigations](LINK)
+[Risks and mitigations](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Risk-identification-and-Mitigation)
  
 ---
  
