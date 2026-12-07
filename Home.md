@@ -83,7 +83,7 @@ The Internship Tracker is a web app (React 19, TypeScript, Vite, Tailwind) and a
 [Test scenarios with pass/fail history](LINK). *Add a final dated run column before submitting.*
  
 ### 7.2 Alpha Test Results
-[Alpha test report](LINK)
+[Alpha test report](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)
  
 ### 7.3 Known Issues
 - [#XX – title](LINK)
