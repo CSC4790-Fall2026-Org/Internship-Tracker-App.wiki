@@ -10,7 +10,7 @@
 | 1.2 Final Poster | [Poster](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/poster/Pipeline.jpg) |
 | 1.3 Lightning Talk | [Lightning talk slides](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/lightning-talk/Pipeline%20Lightning%20Talk.pptx) |
 | 1.4 Project Management | [GitHub Project board](https://github.com/orgs/CSC4790-Fall2026-Org/projects/11) |
-| 1.5 Final Demo Video | [OneDrive folder](LINK) | 
+| 1.5 Final Demo Video | [OneDrive folder](https://villanova-my.sharepoint.com/:v:/g/personal/koberm01_villanova_edu/IQAYkZJd7kzpRLH5w5Wm3POBARBXydOLeWDpE110LcxoLMU?e=calpts) | 
 ---
  
 ## 2. Requirements
