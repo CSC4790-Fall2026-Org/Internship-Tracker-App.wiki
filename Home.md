@@ -27,7 +27,7 @@ Status: Completed / Deferred / Removed. *Shallow trench stories are marked with 
 | [Link to card on board](LINK) | Removed |
  
 ### 2.2 Requirements Analysis Artifact
-[Release 1 requirements engineering artifact (wireframe / interviews)](LINK)
+[Release 1 requirements engineering artifact (wireframe)](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Wireframe)
  
 ---
  
