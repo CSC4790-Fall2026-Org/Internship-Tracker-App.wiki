@@ -81,6 +81,63 @@ Pipeline is a web app (React 19, TypeScript, Vite, Tailwind) and a mobile app (R
 - **Job boards block scraping:** most large job boards block servers from fetching their pages, so "Import from posting" works mainly from pasted text ([#62](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/62), [PR #64](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/64)).
 - **Outdated AI-generated code:** our AI coding agent used old Expo APIs, so we added a project rule file telling it to check current docs first ([AI Usage](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/AI-Usage)).
 - **Team skills and schedule:** we chose a well-documented stack, paired members on early stories, and did the riskier work before midterms ([Risk Identification and Mitigation](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Risk-identification-and-Mitigation)). 
+
+### 6.3 Code Samples
+**1. Groq → Gemini fallback** (resolves the API rate-limit challenge in 6.2). Every AI feature calls this one wrapper. If Groq is rate-limited (429), the prompt is over its token cap (413) or the server errors, the same request is sent to Gemini.
+[`supabase/functions/_shared/llm.ts` lines 46–77](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/blob/79e906cf2c95e2285be54ef23415dbb9fd0619c1/Web%20App%20Wireframe%20Design/supabase/functions/_shared/llm.ts#L46-L77)
+```ts
+const shouldFallBack = (status: number) => status === 413 || status === 429 || status >= 500;
+
+export async function chatCompletion(body: Record<string, unknown>, signal?: AbortSignal): Promise<Response> {
+  const targets = LLM_TARGETS.filter((t) => Deno.env.get(t.keyEnv));
+  let res: Response | undefined;
+  for (const [i, target] of targets.entries()) {
+    const last = i === targets.length - 1;
+    res = await fetch(target.url, { /* same OpenAI-style body, with this provider's model */ });
+    if (last || !shouldFallBack(res.status)) return res;
+    console.warn(`${target.name} returned ${res.status}; trying ${targets[i + 1].name}`);
+    await res.body?.cancel();
+  }
+  ...
+}
+```
+
+**2. Refresh cooldown for saved recommendations** (also for the rate-limit challenge). Recommendations are saved in `job_recommendations`. Running the same search again within 10 minutes returns an error instead of calling Adzuna and the LLM again.
+[`supabase/functions/jobs/index.ts` lines 420–435](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/blob/79e906cf2c95e2285be54ef23415dbb9fd0619c1/Web%20App%20Wireframe%20Design/supabase/functions/jobs/index.ts#L420-L435)
+```ts
+if (existing) {
+  // A new job type, new fields or edited searches is a new question, so it gets the short cooldown.
+  const sameFields = [...(existing.career_fields ?? [])].sort().join() === [...profile.career_fields].sort().join();
+  const repeat = existing.job_type === jobType && sameFields && (!customSearches || sameSearches(customSearches, existing.searches as Search[]));
+  const cooldown = repeat ? REFRESH_COOLDOWN_MINUTES : CHANGED_COOLDOWN_MINUTES;
+  const minutesAgo = (Date.now() - new Date(existing.generated_at as string).getTime()) / 60_000;
+  if (minutesAgo < cooldown) {
+    throw new HttpError(429, /* "Refresh again in N minutes..." */);
+  }
+}
+```
+
+**3. Matching the kind of role the user wants** (resolves the poorly fitting recommendations challenge in 6.2). Adzuna can't filter by internship or experience level, so the job type chosen in onboarding is applied in two places: a rule in the LLM prompt that plans the searches, and a title check on each result.
+[`supabase/functions/jobs/index.ts` lines 61–77](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/blob/79e906cf2c95e2285be54ef23415dbb9fd0619c1/Web%20App%20Wireframe%20Design/supabase/functions/jobs/index.ts#L61-L77) and [lines 263–271](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/blob/79e906cf2c95e2285be54ef23415dbb9fd0619c1/Web%20App%20Wireframe%20Design/supabase/functions/jobs/index.ts#L263-L271)
+```ts
+const INTERN_WORDS = /\b(intern|interns|internship|internships|co-?op)\b/i;
+const SENIOR_WORDS = /\b(senior|sr|lead|principal|staff|manager|director|head|vp|architect)\b|\b(ii|iii|iv)\b/i;
+
+function fitsJobType(jobType: JobType, title: string) {
+  if (jobType === "auto" || jobType === "internship") return true;
+  if (INTERN_WORDS.test(title)) return false;
+  return jobType !== "new_grad" || !SENIOR_WORDS.test(title);
+}
+
+const JOB_TYPE_RULE: Record<JobType, string> = {
+  // New grad hiring runs 9-12 months ahead, so a senior recruiting in the fall wants full-time roles, not internships.
+  auto: `- Decide between internships and full-time roles from the graduation date and today's date: ...`,
+  internship: `- The student wants internships. Include "intern" in every "what".`,
+  new_grad: `- The student wants full-time new grad / entry-level roles. Never include "intern". ...`,
+  ...
+};
+```
+
 ### 6.3 Code Samples
 - [Sample 1 – description](LINK to file#L10-L40 or commit)
 - [Sample 2 – description](LINK)
