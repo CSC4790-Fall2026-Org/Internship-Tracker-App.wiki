@@ -41,17 +41,6 @@ Status is Completed, Deferred or Removed. Stories marked **\*Shallow trench** ma
 | As a student, I want my career coach conversations to be saved, so that I can come back to earlier advice. ([#88](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/88)) | Deferred |
 | As a student, I want the career coach to give feedback on my resume using my Brag Doc, so that I can improve it. ([Alpha test feedback](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)) | Deferred |
 | As a student, I want suggestions for networking opportunities and help drafting outreach messages, so that I can build connections at companies I'm applying to. ([Alpha test feedback](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)) | Deferred |
-
-### 2.1 Key User Stories
-Status: Completed / Deferred / Removed. *Shallow trench stories are marked with \*.*
- 
-| User Story | Status |
-| --- | --- |
-| As a student, I want to … so that … \* | Completed |
-| As a student, I want to … so that … \* | Completed |
-| As a student, I want to … so that … | Completed |
-| As a student, I want to … so that … | Deferred |
-| [Link to card on board](LINK) | Removed |
  
 ### 2.2 Requirements Analysis Artifact
 [Release 1 requirements engineering artifact (wireframe)](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Wireframe)
