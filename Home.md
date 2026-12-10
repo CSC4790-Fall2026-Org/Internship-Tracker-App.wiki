@@ -139,9 +139,7 @@ const JOB_TYPE_RULE: Record<JobType, string> = {
 ```
  
 ### 6.4 User Interface
-- [Screenshot – Dashboard](LINK)
-- [Screenshot – Applications](LINK)
-- [Screenshot – AI Career Coach](LINK)
+- [Screenshots](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/User-Interface-Screenshots)
  
 ---
  
