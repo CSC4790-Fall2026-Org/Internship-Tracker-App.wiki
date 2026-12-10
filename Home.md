@@ -137,10 +137,6 @@ const JOB_TYPE_RULE: Record<JobType, string> = {
   ...
 };
 ```
-
-### 6.3 Code Samples
-- [Sample 1 – description](LINK to file#L10-L40 or commit)
-- [Sample 2 – description](LINK)
  
 ### 6.4 User Interface
 - [Screenshot – Dashboard](LINK)
