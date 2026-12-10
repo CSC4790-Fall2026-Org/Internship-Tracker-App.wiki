@@ -14,7 +14,34 @@
 ---
  
 ## 2. Requirements
- 
+
+### 2.1 Key User Stories
+Status is Completed, Deferred or Removed. Stories marked **\*Shallow trench** made up our Release 1 scope: application tracking and the dashboard. Links go to the matching item on our [project board](https://github.com/orgs/CSC4790-Fall2026-Org/projects/11).
+
+| User Story | Status |
+| --- | --- |
+| As a student, I want a dashboard to view my applications, so that I can stay organized with upcoming things to do. ([#2](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/2)) | Completed<br>**\*Shallow trench** |
+| As a user, I can add a new job/internship application with company, position, and status, so that it's saved in the system. ([#11](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/11)) | Completed<br>**\*Shallow trench** |
+| As a user, I can see a list of all applications I've added, so that I know what I'm tracking. ([#12](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/12)) | Completed<br>**\*Shallow trench** |
+| As a user, I can click into an application to see its full details, so that I can review it later. ([#13](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/13)) | Completed<br>**\*Shallow trench** |
+| As a user, I can change an application's status (e.g., Applied → Interviewing), so that my tracker reflects reality. ([#14](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/14)) | Completed<br>**\*Shallow trench** |
+| As a student, I want to sign in with email or Google, so that my applications are private and saved to my account. ([#6](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/6), [#37](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/37)) | Completed |
+| As a student, I want a place to view the deadlines of my applications, so that I can stay on top of deadline dates. ([#1](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/1)) | Completed |
+| As a student, I want my Pipeline deadlines and interviews to show up in Google Calendar, so that I see them next to the rest of my schedule. ([#47](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/47), [PR #60](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/60)) | Completed |
+| As a student, I want to drag applications between status columns on a Kanban board, including on my phone, so that updating status is quick. ([#43](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/43), [#56](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/56)) | Completed |
+| As a student, I want to import my existing tracking spreadsheet as a CSV, so that I don't have to re-enter past applications. ([#45](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/45)) | Completed |
+| As a student, I want to keep a list of my networking contacts at each company, so that I know who to follow up with. ([#22](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/22)) | Completed |
+| As a student, I want to upload my resume and get job and internship recommendations that match it, so that I find openings I'd be a good fit for. ([#32](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/32), [#41](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/41), [#42](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/42)) | Completed |
+| As a graduating senior, I want to say what kind of role and field I'm looking for, so that I get full-time matches in my field instead of internships. ([#54](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/54), [PR #58](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/58), [PR #59](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/59)) | Completed |
+| As a student, I want to ask an AI career coach questions about my own applications, so that I get advice specific to my search. ([#38](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/38)) | Completed |
+| As a student, I want to paste a job posting and have the application form filled in, so that adding an application takes seconds. ([#62](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/62), [PR #64](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/64)) | Completed |
+| As a working professional, I want to log what I accomplished in a role and build a brag doc, so that Pipeline stays useful after I land a job. ([Release 1 feedback](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Feedback), [PR #57](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/57)) | Completed |
+| As a student, I want a mobile app that uses the same account as the web app, so that I can check and update my applications on my phone. ([#48](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/48), [PR #65](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/pull/65)) | Completed |
+| As a student, I want to use the web app at a public URL, so that I don't have to run it locally. ([#55](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/55)) | Deferred |
+| As a student, I want my career coach conversations to be saved, so that I can come back to earlier advice. ([#88](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/issues/88)) | Deferred |
+| As a student, I want the career coach to give feedback on my resume using my Brag Doc, so that I can improve it. ([Alpha test feedback](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)) | Deferred |
+| As a student, I want suggestions for networking opportunities and help drafting outreach messages, so that I can build connections at companies I'm applying to. ([Alpha test feedback](https://github.com/CSC4790-Fall2026-Org/Internship-Tracker-App/wiki/Alpha-Test-Results)) | Deferred |
+
 ### 2.1 Key User Stories
 Status: Completed / Deferred / Removed. *Shallow trench stories are marked with \*.*
  
